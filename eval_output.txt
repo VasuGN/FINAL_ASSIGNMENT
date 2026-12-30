@@ -1,0 +1,62 @@
+=== DEV set (used for tuning) ===
+DEV: 15/15 passed
+
+=== HELD-OUT set (not used for tuning) ===
+[PASS] supported=True  top_page=2
+       Q: What is the maximum number of annual leave days I can carry over?
+       A: From the document: Unused annual leave of up to 10 days may be carried forward to the next January. [1] Annual leave: Full-time employees receive 24 days of paid annual leave per calendar year, accrued at 2 days per month. [1]
+
+[PASS] supported=True  top_page=2
+       Q: Do I need a doctor's note if I am sick for three days?
+       A: From the document: Sick leave: Employees receive 12 days of paid sick leave per year. [1]
+
+[FAIL] supported=False top_page=3
+       Q: How long do I have to claim back money I spent on travel?
+       A: I couldn't find an answer to that in the uploaded documents, so I won't guess. Try rephrasing the question, or check with the policy owner directly. The closest section I found is in halcyon_employee_handbook.pdf, page 3, but it does not answer this question.
+
+[PASS] supported=True  top_page=2
+       Q: When do leave requests need to be submitted?
+       A: From the document: Leave requests must be submitted through the HR portal at least 7 days in advance. [1]
+
+[PASS] supported=True  top_page=2
+       Q: Is maternity leave paid?
+       A: From the document: Parental leave: Eligible mothers receive 26 weeks of paid maternity leave. [1] Employees who have completed 90 days of service receive 2 weeks of paid paternity leave. [1]
+
+[PASS] supported=True  top_page=4
+       Q: Can I use the VPN on public wifi?
+       A: From the document: A VPN must be used whenever a company laptop connects to a public network. [1]
+
+[PASS] supported=True  top_page=4
+       Q: What happens if my laptop is stolen?
+       A: From the document: Company laptops must use full-disk encryption. [1]
+
+[PASS] supported=True  top_page=4
+       Q: Who should I contact about a lost device?
+       A: From the document: A lost or stolen company device must be reported to the IT Service Desk within 2 hours of discovery. [1]
+
+[PASS] supported=False top_page=None
+       Q: What is the health insurance coverage for dependants?
+       A: I couldn't find an answer to that in the uploaded documents, so I won't guess. Try rephrasing the question, or check with the policy owner directly.
+
+[FAIL] supported=True  top_page=2
+       Q: How many public holidays are there in a year?
+       A: From the document: Sick leave: Employees receive 12 days of paid sick leave per year. [1]
+
+[PASS] supported=False top_page=None
+       Q: What is the salary band for a senior engineer?
+       A: I couldn't find an answer to that in the uploaded documents, so I won't guess. Try rephrasing the question, or check with the policy owner directly.
+
+[PASS] supported=False top_page=3
+       Q: Can I expense my gym membership?
+       A: I couldn't find an answer to that in the uploaded documents, so I won't guess. Try rephrasing the question, or check with the policy owner directly. The closest section I found is in halcyon_employee_handbook.pdf, page 3, but it does not answer this question.
+
+[FAIL] supported=True  top_page=2
+       Q: Who approves my annual leave?
+       A: From the document: Unused annual leave of up to 10 days may be carried forward to the next January. [1] Annual leave: Full-time employees receive 24 days of paid annual leave per calendar year, accrued at 2 days per month. [1]
+
+[PASS] supported=False top_page=4
+       Q: What is the process for ordering new office furniture?
+       A: I couldn't find an answer to that in the uploaded documents, so I won't guess. Try rephrasing the question, or check with the policy owner directly. The closest section I found is in halcyon_employee_handbook.pdf, page 4, but it does not answer this question.
+
+HELD-OUT: 11/14 passed
+

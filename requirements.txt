@@ -1,0 +1,10 @@
+# Tested with: streamlit 1.69.0, pypdf 6.21.4, scikit-learn 1.9.1, nltk 3.10.4,
+# google-genai 3.12.0, langchain-text-splitters 1.2.0
+streamlit>=1.40
+pypdf>=5.0
+scikit-learn>=1.5
+nltk>=3.9
+langchain-text-splitters>=0.3
+google-genai>=1.0
+# Only needed to regenerate the sample handbook (make_sample_pdf.py)
+reportlab>=4.0
